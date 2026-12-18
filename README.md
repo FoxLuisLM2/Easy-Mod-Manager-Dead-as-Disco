@@ -10,6 +10,7 @@ I built this tool to make modding and custom song management simple and accessib
 ## Inspiration & Credits
 - Inspired by the workflow and community ideas from **"Dead as Disco - Mod (and songs) Manager"** by **elotq64** (Nexus Mods). Thanks for helping make modding and song management easier for players.
 - Created by **FoxLuisLM2**, with development, UI/dialog structure, and code assistance from **Gemini**.
+githud: https://github.com/Elotq64/DAD_Mod_Manager
 
 ## How It Works
 
